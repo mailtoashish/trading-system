@@ -1,0 +1,10 @@
+alpaca-py
+yfinance
+pandas
+pyarrow
+python-dotenv
+sqlalchemy
+numpy
+matplotlib
+pytz
+scipy

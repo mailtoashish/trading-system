@@ -1,0 +1,29 @@
+# Credentials — NEVER commit these
+.env
+
+# Claude Code local settings
+.claude/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+*.egg
+
+# Data & logs
+data/raw/
+logs/
+
+# Backtest charts
+*.png
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
